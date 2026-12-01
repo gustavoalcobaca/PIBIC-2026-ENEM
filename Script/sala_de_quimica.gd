@@ -141,14 +141,19 @@ func criar_alternativas():
 
 func _responder(indice: int):
 
+	if atividade_concluida:
+		return
+
 	if indice == resposta_correta:
 
-		# Exibe a mensagem de acerto
 		resultado.text = "Resposta correta! Experimento concluído."
 		resultado.show()
 
-		# Esconde somente as alternativas
+		# Esconde as alternativas
 		lista_alternativas.hide()
+
+		# Esconde o botão de tentar novamente
+		botao_recomecar.hide()
 
 		# Registra a atividade apenas uma vez
 		if not atividade_concluida:
@@ -163,12 +168,13 @@ func _responder(indice: int):
 
 			print("Atividade de Química registrada!")
 
-		botao_recomecar.show()
-
 	else:
 
 		resultado.text = "Resposta incorreta! Tente novamente."
 		resultado.show()
+
+		# Disponibiliza uma nova tentativa
+		botao_recomecar.show()
 
 		
 func _ready():

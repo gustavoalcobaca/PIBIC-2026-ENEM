@@ -238,6 +238,46 @@ func calcular_progresso(
 		float(quantidade_concluida) / float(total) * 100.0
 	)
 
+# ==================================================
+# CALCULAR PROGRESSO DA SÉRIE
+# ==================================================
+
+func calcular_progresso_serie(ano: String) -> int:
+
+	var materias: Array[Dictionary] = [
+		fisica,
+		quimica,
+		biologia
+	]
+
+	var total_atividades := 0
+	var total_concluidas := 0
+
+	for banco in materias:
+
+		if not banco.has(ano):
+			continue
+
+		var dados: Dictionary = banco[ano]
+		var atividades: Dictionary = dados["atividades"]
+		var concluidas: Array = dados["atividades_concluidas"]
+
+		for id in atividades:
+
+			if not atividades[id]["disponivel"]:
+				continue
+
+			total_atividades += 1
+
+			if concluidas.has(id):
+				total_concluidas += 1
+
+	if total_atividades == 0:
+		return 0
+
+	return roundi(
+		float(total_concluidas) / float(total_atividades) * 100.0
+	)
 
 # ==================================================
 # ATUALIZAR DADOS DO PAINEL

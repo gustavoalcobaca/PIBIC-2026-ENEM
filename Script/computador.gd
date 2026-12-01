@@ -15,6 +15,7 @@ extends Control
 @onready var barra_materia = $Desktop/PainelMateria/BarraMateria
 @onready var texto_materia = $Desktop/PainelMateria/TextoMateria
 @onready var assuntos = $Desktop/PainelMateria/Assuntos
+@onready var barra_serie = $Desktop/Menu/ProgressoSerie
 
 @onready var barra_ansiedade = get_node("Desktop/Menu/Barra de ansiedade/CanvasLayer/TextureRect/HSlider")
 @onready var label_ansiedade = get_node("Desktop/Menu/Barra de ansiedade/CanvasLayer/TextureRect/HSlider/Label")
@@ -319,13 +320,12 @@ func atualizar_desktop():
 	$Desktop/Menu/Conteudo.add_item("2º Ano")
 	$Desktop/Menu/Conteudo.add_item("3º Ano")
 
-
-	$Desktop/Menu/ProgressoSerie.max_value = 100
-	$Desktop/Menu/ProgressoSerie.value = DadosOperador.progresso_serie
-
 	$Desktop/PainelMateria.visible = false
 	
 	match DadosOperador.conteudo:
+		
+		
+		
 		"1º Ano":
 			$Desktop/Menu/Conteudo.select(0)
 		"2º Ano":
@@ -333,6 +333,19 @@ func atualizar_desktop():
 		"3º Ano":
 			$Desktop/Menu/Conteudo.select(2)
 			
+
+# ==================================================
+# ATUALIZAR PROGRESSO DA SÉRIE
+# ==================================================
+
+func atualizar_progresso_serie() -> void:
+
+	barra_serie.max_value = 100
+
+	barra_serie.value = BancoMaterias.calcular_progresso_serie(
+		DadosOperador.conteudo
+	)
+
 # ==================================================
 # ABRIR PAINEL DA MATÉRIA
 # ==================================================
@@ -370,7 +383,7 @@ func abrir_painel(nome:String, materia:Dictionary):
 # BOTÃO DE CONTEÚDO/SÉRIE
 # ==================================================
 
-func _on_conteudo_item_selected(index:int):
+func _on_conteudo_item_selected(index: int) -> void:
 
 	match index:
 		0:
@@ -379,7 +392,7 @@ func _on_conteudo_item_selected(index:int):
 			DadosOperador.conteudo = "2º Ano"
 		2:
 			DadosOperador.conteudo = "3º Ano"
-			
+	atualizar_progresso_serie()
 # ==================================================
 # FUNÇÃO PARA CONTROLAR O ABRIR/FECHER DA SALAS DE AULA/PROGRESSO DA MATERIA
 # ==================================================

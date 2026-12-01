@@ -95,20 +95,20 @@ layout_mode = 0
 offset_left = 20.0
 offset_top = 46.0
 offset_right = 313.0
-offset_bottom = 127.0
+offset_bottom = 208.0
 
 [node name="FeedbackTitulo" type="Label" parent="FeedbackPanel" unique_id=1902235716]
 layout_mode = 0
-offset_left = 666.0
-offset_top = -33.0
-offset_right = 975.0
-offset_bottom = -10.0
+offset_top = -1.0
+offset_right = 293.0
+offset_bottom = 29.0
 
 [node name="FeedbackTexto" type="Label" parent="FeedbackPanel" unique_id=596532698]
 layout_mode = 0
-offset_left = 665.0
-offset_right = 970.0
-offset_bottom = 139.0
+offset_left = 2.0
+offset_top = 30.0
+offset_right = 291.0
+offset_bottom = 169.0
 
 [node name="Continuar" type="Button" parent="FeedbackPanel" unique_id=647537592]
 layout_mode = 0
