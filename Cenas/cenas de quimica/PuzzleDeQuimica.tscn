@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://sbfedypbkykq"]
+
+[ext_resource type="Texture2D" uid="uid://bqlai3i5flhaa" path="res://Assets/Sala-de-quimica.png" id="1_0brvi"]
+
+[node name="PuzzleDeQuimica" type="Control" unique_id=1710654038]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1860398815]
+layout_mode = 0
+offset_left = -10.0
+offset_top = -228.0
+offset_right = 1027.0
+offset_bottom = 499.0
+texture = ExtResource("1_0brvi")
+expand_mode = 1
+
+[node name="Frascos" type="Control" parent="." unique_id=987578309]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Mel" type="Polygon2D" parent="Frascos" unique_id=156105958]
+position = Vector2(1, 0)
+color = Color(0.9019608, 0.6117647, 0.33333334, 0.78039217)
+polygon = PackedVector2Array(374, 322, 391, 322, 391, 390, 382, 394, 373, 391)
+
+[node name="Agua" type="Polygon2D" parent="Frascos" unique_id=877194798]
+color = Color(0, 1, 1, 0.5372549)
+polygon = PackedVector2Array(414, 322, 431, 322, 431, 390, 422, 393, 414, 390)
+
+[node name="Oleo" type="Polygon2D" parent="Frascos" unique_id=19351672]
+color = Color(0.6745098, 0.6431373, 0.21960784, 0.7529412)
+polygon = PackedVector2Array(453, 322, 471, 322, 471, 390, 462, 393, 453, 390)
+
+[node name="Alcool" type="Polygon2D" parent="Frascos" unique_id=555786266]
+position = Vector2(33, -21)
+color = Color(0.9882353, 0.80784315, 0.50980395, 0.70980394)
+polygon = PackedVector2Array(461, 410, 469, 414, 479, 410, 479, 343, 461, 343)
+
+[node name="Mistura" type="Control" parent="." unique_id=1047498067]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="FrascoAgitar" type="Control" parent="Mistura" unique_id=296766382]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Mel" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1367596087]
+
+[node name="Agua" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1888542152]
+
+[node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1987248656]
+
+[node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=616400677]
+
+[node name="FrascoAdicionar" type="Control" parent="Mistura" unique_id=1165406885]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Mel" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1016917081]
+
+[node name="Agua" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1668974880]
+
+[node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=518085725]
+
+[node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1023628598]
+
+[node name="Reação" type="Control" parent="." unique_id=540292591]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Agitar" type="Control" parent="Reação" unique_id=2110455192]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Solubilidade" type="Polygon2D" parent="Reação/Agitar" unique_id=627591281]
+
+[node name="Adicionar" type="Control" parent="Reação" unique_id=346114029]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Densidade" type="Polygon2D" parent="Reação/Adicionar" unique_id=345807715]
