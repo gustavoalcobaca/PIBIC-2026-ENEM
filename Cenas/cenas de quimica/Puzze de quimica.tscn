@@ -1,0 +1,169 @@
+[gd_scene format=3 uid="uid://2rtcfkevrhob"]
+
+[ext_resource type="Texture2D" uid="uid://bqlai3i5flhaa" path="res://Assets/Sala-de-quimica.png" id="1_eky8x"]
+
+[sub_resource type="GDScript" id="GDScript_eky8x"]
+script/source = "extends Node
+
+@onready var fases_duas = [
+	$\"Frascos resultado/Liquidos/fase superior\",
+	$\"Frascos resultado/Liquidos/fase inferior\"
+]
+
+@onready var fases_quatro = [
+	$\"Frascos resultado/Liquidos/fase 1\",
+	$\"Frascos resultado/Liquidos/fase 2\",
+	$\"Frascos resultado/Liquidos/fase 3\",
+	$\"Frascos resultado/Liquidos/fase 4\"
+]
+
+
+func _ready():
+	ocultar_resultados()
+
+
+func ocultar_resultados():
+	for fase in fases_duas + fases_quatro:
+		fase.hide()
+
+
+func mostrar_fases(escolhidas: Array):
+	ocultar_resultados()
+
+	for fase in escolhidas:
+		fase.show()
+
+
+#func _on_agitar_pressed():
+	mostrar_fases(fases_duas)
+
+
+#func _on_adicionar_lentamente_pressed():
+	mostrar_fases(fases_quatro)
+
+
+func _on_agitar_pressed() -> void:
+	pass # Replace with function body.
+"
+
+[node name="PuzzeDeQuimica" type="Control" unique_id=725924489]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_eky8x")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2131695816]
+layout_mode = 0
+offset_right = 1011.0
+offset_bottom = 492.0
+texture = ExtResource("1_eky8x")
+expand_mode = 3
+
+[node name="Area Experimento" type="Control" parent="." unique_id=1685492290]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Recipiente" type="TextureRect" parent="Area Experimento" unique_id=1020141657]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Frascos resultado" type="Node2D" parent="." unique_id=1125391695]
+
+[node name="Liquidos" type="Node2D" parent="Frascos resultado" unique_id=569845003]
+
+[node name="fase superior" type="Polygon2D" parent="Frascos resultado/Liquidos" unique_id=211443345]
+position = Vector2(-1, -1)
+color = Color(0.76, 0.6966666, 0, 0.37254903)
+polygon = PackedVector2Array(549, 379, 532, 379, 532, 337, 549, 337)
+
+[node name="fase inferior" type="Polygon2D" parent="Frascos resultado/Liquidos" unique_id=401766688]
+position = Vector2(-32, 212)
+scale = Vector2(1.0588236, 0.5061729)
+color = Color(0.87, 0.56985, 0.08700002, 0.37254903)
+polygon = PackedVector2Array(532, 328, 540.16125, 328.00003, 549, 328, 548.0555, 409, 532, 408)
+
+[node name="fase 1" type="Polygon2D" parent="Frascos resultado/Liquidos" unique_id=140780685]
+position = Vector2(-35.6875, -355)
+scale = Vector2(1.0625, 1.8571428)
+color = Color(1.825, 1.201, 0, 0.584)
+polygon = PackedVector2Array(570.05884, 416.76926, 587, 416.76926, 587, 402, 578.8224, 402, 571, 401.69232, 571.00006, 408.99622)
+
+[node name="fase 2" type="Polygon2D" parent="Frascos resultado/Liquidos" unique_id=1278574286]
+position = Vector2(0, -97.74989)
+scale = Vector2(1, 1.2499998)
+color = Color(0, 0.98039216, 0.9019608, 0.25490198)
+polygon = PackedVector2Array(571, 391, 588, 391, 589, 375, 580, 375, 571, 375)
+
+[node name="fase 3" type="Polygon2D" parent="Frascos resultado/Liquidos" unique_id=826737547]
+position = Vector2(-72.501785, -92.74997)
+scale = Vector2(1.1250031, 1.25)
+color = Color(1, 1.002, 0, 0.59)
+polygon = PackedVector2Array(588, 371, 572, 371, 572, 351, 588, 351, 588, 361)
+
+[node name="fase 4" type="Polygon2D" parent="Frascos resultado/Liquidos" unique_id=1678697774]
+position = Vector2(0, -46.13336)
+scale = Vector2(1, 1.1333333)
+color = Color(0.8, 0.8666667, 1, 0.39215687)
+polygon = PackedVector2Array(589, 346, 572, 346, 572, 331, 580.5097, 331, 589, 331)
+
+[node name="Frasco frente" type="Sprite2D" parent="Frascos resultado" unique_id=1587353496]
+
+[node name="Frasco" type="Node2D" parent="." unique_id=1418881354]
+
+[node name="Liquidos" type="Node2D" parent="Frasco" unique_id=1375421177]
+
+[node name="Mel" type="Polygon2D" parent="Frasco/Liquidos" unique_id=898734597]
+position = Vector2(-114, 16)
+color = Color(1.825, 1.201, 0, 0.584)
+polygon = PackedVector2Array(489, 405, 505, 404, 504, 319, 490, 319)
+
+[node name="Agua" type="Polygon2D" parent="Frasco/Liquidos" unique_id=1549203295]
+position = Vector2(0, 79.22998)
+scale = Vector2(1, 0.81)
+color = Color(0, 0.98039216, 0.9019608, 0.25490198)
+polygon = PackedVector2Array(413, 417, 429, 417, 430, 317, 413, 318)
+
+[node name="olio" type="Polygon2D" parent="Frasco/Liquidos" unique_id=1651909094]
+position = Vector2(0, 76)
+scale = Vector2(1, 0.8181818)
+color = Color(0.9999295, 1.002135, 0, 0.59000003)
+polygon = PackedVector2Array(453, 418, 467, 418, 468, 320, 452, 319)
+
+[node name="Alcool" type="Polygon2D" parent="Frasco/Liquidos" unique_id=263823172]
+position = Vector2(6.1035156e-05, 80.847015)
+scale = Vector2(1, 0.80612224)
+color = Color(0.8, 0.8666667, 1, 0.39215687)
+polygon = PackedVector2Array(489, 416, 508, 417, 508, 319, 492, 319)
+
+[node name="frasco frente" type="Sprite2D" parent="Frasco" unique_id=1716232944]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=670768594]
+
+[node name="inderface" type="CanvasLayer" parent="." unique_id=1920462411]
+
+[node name="Instrução" type="Button" parent="inderface" unique_id=1151591398]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Agitar" type="Button" parent="inderface" unique_id=1375279075]
+offset_left = 702.0
+offset_top = 349.0
+offset_right = 858.0
+offset_bottom = 380.0
+text = "Agitar a substancia"
+
+[node name="Adicionar lentamente" type="Button" parent="inderface" unique_id=201854582]
+offset_left = 655.0
+offset_top = 395.0
+offset_right = 930.0
+offset_bottom = 426.0
+text = "adicionar a substancia lentamente"
+
+[connection signal="pressed" from="inderface/Agitar" to="." method="_on_agitar_pressed"]
+[connection signal="pressed" from="inderface/Adicionar lentamente" to="." method="_on_adicionar_lentamente_pressed"]

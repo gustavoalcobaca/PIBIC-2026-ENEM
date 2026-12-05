@@ -30,6 +30,10 @@ window/stretch/mode="canvas_items"
 
 movie_writer/movie_file="C:/Users/gusta/Videos/GravacoesGodot/teste.avi"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg")
+
 [file_customization]
 
 folder_colors={
