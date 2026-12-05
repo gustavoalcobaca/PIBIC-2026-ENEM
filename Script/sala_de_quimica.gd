@@ -31,6 +31,7 @@ extends Control
 
 @onready var material_apoio = $MaterialApoioUI
 
+
 @onready var botao_solubilidade = $MaterialApoioUI/PainelApoio/BotaoSolubilidade
 @onready var botao_miscibilidade = $MaterialApoioUI/PainelApoio/BotaoMiscibilidade
 @onready var botao_densidade = $MaterialApoioUI/PainelApoio/BotaoDensidade
@@ -178,6 +179,8 @@ func _responder(indice: int):
 
 		
 func _ready():
+
+	_atualizar_atividades()
 	
 	botao_consultar.hide()
 	
@@ -221,7 +224,34 @@ func _ready():
 	botao_avancar_apoio.pressed.connect(_avancar_apoio)
 	botao_consultar.pressed.connect(_consultar_propriedades)
 	
+	
+	
 
+func _atualizar_atividades() -> void:
+
+	var ano_selecionado: String = DadosOperador.conteudo
+
+	var dados_ano: Dictionary = BancoMaterias.quimica.get(
+		ano_selecionado,
+		{}
+	)
+
+	var atividades: Dictionary = dados_ano.get(
+		"atividades",
+		{}
+	)
+
+	var dados_experimento: Dictionary = atividades.get(
+		"experimento_misturas",
+		{}
+	)
+
+	var disponivel: bool = dados_experimento.get(
+		"disponivel",
+		false
+	)
+
+	papel.visible = disponivel
 
 # ==================================================
 # BOTÃO VOLTAR
@@ -290,6 +320,11 @@ func _recomecar():
 # ==================================================
 
 func _on_papel_pressed() -> void:
+
+	_atualizar_atividades()
+
+	if not papel.visible:
+		return
 
 	_abrir_questao()
 	

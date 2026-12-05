@@ -39,17 +39,17 @@ stretch_mode = 5
 
 [node name="Papel" type="TextureButton" parent="." unique_id=1095871391]
 layout_mode = 0
-offset_left = 415.0
-offset_top = 147.0
-offset_right = 446.0
-offset_bottom = 190.0
+offset_left = 420.0
+offset_top = 148.0
+offset_right = 451.0
+offset_bottom = 191.0
 pivot_offset = Vector2(71.51358, -1.4089355)
 texture_normal = ExtResource("4_mvwbu")
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="PointLight2D" type="PointLight2D" parent="Papel" unique_id=1743807987]
-position = Vector2(15.5, 21.499985)
+position = Vector2(12, 24)
 scale = Vector2(0.02832031, 0.027994787)
 texture = ExtResource("4_mvwbu")
 
