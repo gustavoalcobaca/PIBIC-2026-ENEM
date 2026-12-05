@@ -117,7 +117,7 @@ func _sair():
 # FUNÇÕES DE ESCRITA NO TERMINAL
 # ==================================================
 
-func escrever_linha(texto:String, tempo:float = 0.5):
+func escrever_linha(texto:String, tempo:float = 0.25):
 
 	terminal.append_text(texto + "\n")
 
@@ -129,31 +129,31 @@ func escrever_linha(texto:String, tempo:float = 0.5):
 	await get_tree().create_timer(tempo).timeout
 
 
-func ok(tempo:float = 0.3):
+func ok(tempo:float = 0.1):
 	await escrever_linha("[color=#00FF66]OK[/color]", tempo)
 
 
-func erro(tempo:float = 1.5):
+func erro(tempo:float = 0.2):
 	await escrever_linha("[color=#FF3B30]ERRO[/color]", tempo)
 
 
-func falha(tempo:float = 1.5):
+func falha(tempo:float = 0.2):
 	await escrever_linha("[color=#FFA500]FALHA[/color]", tempo)
 
 
-func aviso(texto:String, tempo:float = 1.0):
+func aviso(texto:String, tempo:float = 0.2):
 	await escrever_linha("[color=#FFD700]" + texto + "[/color]", tempo)
 
 
-func info(texto:String, tempo:float = 1.0):
+func info(texto:String, tempo:float = 0.2):
 	await escrever_linha("[color=#00FF66]" + texto + "[/color]", tempo)
 
 
-func sistema(texto:String, tempo:float = 1.0):
+func sistema(texto:String, tempo:float = 0.2):
 	await escrever_linha("[color=#00FF66]" + texto + "[/color]", tempo)
 
 
-func comando(texto:String, tempo:float = 0.9):
+func comando(texto:String, tempo:float = 0.15):
 	await escrever_linha("[color=#D0D0D0]" + texto + "[/color]", tempo)
 
 

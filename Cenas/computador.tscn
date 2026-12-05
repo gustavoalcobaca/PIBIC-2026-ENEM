@@ -138,9 +138,10 @@ offset_bottom = 35.0
 [node name="NomeOperador" type="LineEdit" parent="Boot" unique_id=1591984768]
 layout_mode = 0
 offset_left = 374.0
-offset_top = 266.0
-offset_right = 556.0
-offset_bottom = 297.0
+offset_top = 308.0
+offset_right = 592.0
+offset_bottom = 339.0
+placeholder_text = "Digite Nome de Usuario"
 
 [node name="EscolhaSerie" type="Control" parent="Boot" unique_id=1775927960]
 anchors_preset = 0
