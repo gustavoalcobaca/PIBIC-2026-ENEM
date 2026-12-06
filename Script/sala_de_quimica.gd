@@ -9,7 +9,6 @@ extends Control
 @onready var botao_frasco = $Botao_frasco
 @onready var luz = $Botao_frasco/PointLight2D
 
-
 func _ready() -> void:
 
 	# Botão voltar
@@ -17,13 +16,6 @@ func _ready() -> void:
 
 	# Botão química
 	botao_frasco.pressed.connect(_puzzles_quimica)
-
-	# Iluminação
-	botao_frasco.mouse_entered.connect(_on_puzzlesquimica_mouse_entered)
-	botao_frasco.mouse_exited.connect(_on_puzzlesquimica_mouse_exited)
-
-	luz.energy = 0.0
-
 
 # ==================================================
 # BOTÃO VOLTAR

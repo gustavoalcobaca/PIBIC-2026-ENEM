@@ -36,6 +36,7 @@ extends Control
 @onready var alternativa_c = $Questao/Alternativas/AlternativaC
 @onready var alternativa_d = $Questao/Alternativas/AlternativaD
 @onready var alternativa_e = $Questao/Alternativas/AlternativaE
+@onready var botao_voltar = $BotaoVoltar
 
 var selecao_completa: bool = false
 var experimento_agitado: bool = false
@@ -47,14 +48,13 @@ var questao_concluida: bool = false
 
 func _ready() -> void:
 	# Frasco Agitar
+	botao_voltar.pressed.connect(_voltar)
 	botao_agitar.pressed.connect(_agitar)
 	botao_mel.pressed.connect(_selecionar_mel)
 	botao_agua.pressed.connect(_selecionar_agua)
 	botao_oleo.pressed.connect(_selecionar_oleo)
 	botao_alcool.pressed.connect(_selecionar_alcool)
-	
 	_inicializar_experimento()
-	
 	# Frasco Adicionar 
 	botao_adicionar.pressed.connect(_adicionar)
 	
@@ -224,7 +224,7 @@ func _verificar_resposta(resposta: String) -> void:
 	if resposta == "A":
 		questao_concluida = true
 
-		feedback.text = "Correto! Você identificou as propriedades envolvidas nos experimentos."
+		feedback.text = "Correto! Você identificou as propriedades\n envolvidas nos experimentos."
 		feedback.show()
 
 		alternativa_a.disabled = true
@@ -234,7 +234,7 @@ func _verificar_resposta(resposta: String) -> void:
 		alternativa_e.disabled = true
 
 	else:
-		feedback.text = "Resposta incorreta. Analise novamente os fenômenos observados."
+		feedback.text = "Resposta incorreta.\nAnalise novamente os fenômenos observados."
 		feedback.show()
 func _configurar_questao() -> void:
 
@@ -242,7 +242,7 @@ func _configurar_questao() -> void:
 
 No primeiro experimento, os líquidos foram misturados e agitados. Após um período de repouso, observou-se a formação de duas fases.
 
-No segundo experimento, os líquidos foram adicionados lentamente, sem agitação, observando-se a formação de quatro fases.
+No segundo experimento, os líquidos foram adicionados lentamente, sem agitação,\n observando-se a formação de quatro fases.
 
 Os fenômenos observados nos dois experimentos estão relacionados, respectivamente, às propriedades:"""
 
@@ -251,3 +251,10 @@ Os fenômenos observados nos dois experimentos estão relacionados, respectivame
 	alternativa_c.text = "C) Viscosidade e solubilidade."
 	alternativa_d.text = "D) Miscibilidade e viscosidade."
 	alternativa_e.text = "E) Solubilidade e miscibilidade."
+func _voltar():
+	botao_voltar.disabled = true
+
+	get_tree().change_scene_to_file(
+		"res://Cenas/cenas de quimica/sala_de_quimica.tscn"
+		
+	)

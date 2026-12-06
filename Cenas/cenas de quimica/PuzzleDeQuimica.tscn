@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bqlai3i5flhaa" path="res://Assets/Sala-de-quimica.png" id="1_0brvi"]
 [ext_resource type="Script" uid="uid://dwoxqb14mfr5t" path="res://Script/puzzle_de_quimica.gd" id="1_4xeeh"]
 [ext_resource type="Texture2D" uid="uid://dqvprawfeblc7" path="res://Assets/Imagem Melhorada - Tubos de Ensaio.png novo modelo.png dev novo (1).png" id="2_by3q1"]
+[ext_resource type="Texture2D" uid="uid://b0e08d4pb0117" path="res://Assets/botao-voltar.png" id="3_61wju"]
 [ext_resource type="Texture2D" uid="uid://7c081p0jp4ua" path="res://Assets/reação (1).png" id="4_61wju"]
 
 [node name="PuzzleDeQuimica" type="Control" unique_id=1710654038]
@@ -19,6 +20,15 @@ offset_bottom = 498.0
 texture = ExtResource("1_0brvi")
 expand_mode = 1
 metadata/_edit_lock_ = true
+
+[node name="BotaoVoltar" type="TextureButton" parent="." unique_id=38829359]
+layout_mode = 0
+offset_right = 51.0
+offset_bottom = 50.0
+toggle_mode = true
+texture_normal = ExtResource("3_61wju")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="Frascos" type="Control" parent="." unique_id=987578309]
 anchors_preset = 0
@@ -194,59 +204,62 @@ offset_bottom = 40.0
 
 [node name="Enunciado" type="RichTextLabel" parent="Questao" unique_id=1351227214]
 layout_mode = 0
-offset_right = 386.0
-offset_bottom = 342.0
+offset_left = 4.0
+offset_top = 77.0
+offset_right = 390.0
+offset_bottom = 419.0
 text = "ENUCIADO"
 
 [node name="Alternativas" type="Control" parent="Questao" unique_id=1984536788]
 anchors_preset = 0
-offset_right = 40.0
+offset_left = 20.0
+offset_right = 60.0
 offset_bottom = 40.0
 
 [node name="AlternativaA" type="Button" parent="Questao/Alternativas" unique_id=1219384108]
 layout_mode = 0
-offset_left = 414.0
-offset_top = -2.0
-offset_right = 433.0
-offset_bottom = 29.0
+offset_left = 739.0
+offset_top = 215.0
+offset_right = 758.0
+offset_bottom = 246.0
 text = "A"
 
 [node name="AlternativaB" type="Button" parent="Questao/Alternativas" unique_id=381087089]
 layout_mode = 0
-offset_left = 403.0
-offset_top = 41.0
-offset_right = 422.0
-offset_bottom = 72.0
+offset_left = 739.0
+offset_top = 261.0
+offset_right = 758.0
+offset_bottom = 292.0
 text = "B"
 
 [node name="AlternativaC" type="Button" parent="Questao/Alternativas" unique_id=1017490805]
 layout_mode = 0
-offset_left = 407.0
-offset_top = 129.0
-offset_right = 426.0
-offset_bottom = 160.0
+offset_left = 739.0
+offset_top = 307.0
+offset_right = 758.0
+offset_bottom = 338.0
 text = "C"
 
 [node name="AlternativaD" type="Button" parent="Questao/Alternativas" unique_id=1659507008]
 layout_mode = 0
-offset_left = 274.0
-offset_top = 221.0
-offset_right = 294.0
-offset_bottom = 252.0
+offset_left = 739.0
+offset_top = 350.0
+offset_right = 759.0
+offset_bottom = 381.0
 text = "D"
 
 [node name="AlternativaE" type="Button" parent="Questao/Alternativas" unique_id=1903958091]
 layout_mode = 0
-offset_left = 800.0
-offset_top = 221.0
-offset_right = 817.0
-offset_bottom = 252.0
+offset_left = 739.0
+offset_top = 390.0
+offset_right = 756.0
+offset_bottom = 421.0
 text = "E"
 
 [node name="Feedback" type="Label" parent="Questao" unique_id=619396820]
 layout_mode = 0
-offset_left = 737.0
-offset_top = 142.0
-offset_right = 818.0
-offset_bottom = 165.0
+offset_left = 650.0
+offset_top = 108.0
+offset_right = 731.0
+offset_bottom = 131.0
 text = "Feedback"
