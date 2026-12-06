@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dwk3vyybpxxmr" path="res://Script/sala_de_quimica.gd" id="1_rq8jv"]
 [ext_resource type="Texture2D" uid="uid://b7fsdp0bwi1qe" path="res://Assets/sala quimica.jpg" id="2_uupor"]
 [ext_resource type="Texture2D" uid="uid://b0e08d4pb0117" path="res://Assets/botao-voltar.png" id="3_v0825"]
-[ext_resource type="Texture2D" uid="uid://v0g321mglsu1" path="res://Assets/botao de teste experimento.png" id="4_mvwbu"]
+[ext_resource type="Texture2D" uid="uid://278artgmrc6u" path="res://Assets/botão de quimica experimento.png" id="4_rq8jv"]
 
 [node name="Sala de quimica" type="Control" unique_id=1838474611]
 layout_mode = 3
@@ -37,254 +37,19 @@ texture_normal = ExtResource("3_v0825")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="Papel" type="TextureButton" parent="." unique_id=1095871391]
+[node name="Botao_frasco" type="Button" parent="." unique_id=1414798400]
 layout_mode = 0
-offset_left = 420.0
-offset_top = 148.0
-offset_right = 451.0
-offset_bottom = 191.0
+offset_left = 858.0
+offset_top = 302.0
+offset_right = 935.0
+offset_bottom = 345.0
 pivot_offset = Vector2(71.51358, -1.4089355)
-texture_normal = ExtResource("4_mvwbu")
-ignore_texture_size = true
-stretch_mode = 5
+flat = true
 
-[node name="PointLight2D" type="PointLight2D" parent="Papel" unique_id=1743807987]
-position = Vector2(12, 24)
-scale = Vector2(0.02832031, 0.027994787)
-texture = ExtResource("4_mvwbu")
+[node name="PointLight2D" type="PointLight2D" parent="Botao_frasco" unique_id=1743807987]
+position = Vector2(75.5, 21.000013)
+scale = Vector2(0.7430172, 0.7310925)
+texture = ExtResource("4_rq8jv")
 
-[node name="QuestoesUI" type="Control" parent="." unique_id=945513751]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Titulo" type="Label" parent="QuestoesUI" unique_id=1104906723]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-
-[node name="ColorRect" type="ColorRect" parent="QuestoesUI" unique_id=1668113773]
-layout_mode = 0
-offset_left = 673.0
-offset_top = 18.0
-offset_right = 986.0
-offset_bottom = 406.0
-
-[node name="Enunciado" type="RichTextLabel" parent="QuestoesUI" unique_id=729123082]
-layout_mode = 0
-offset_left = 686.0
-offset_top = 26.0
-offset_right = 976.0
-offset_bottom = 323.0
-theme_override_colors/default_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/normal_font_size = 12
-text = "Origem: ENEM PPL 2023
-
-Tópico: Soluções e Propriedades Química
-
-As figuras mostram dois experimentos. No primeiro, foram colocados em um frasco e agitados volumes iguais de mel, água, óleo e álcool etílico. Após alguns minutos, o sistema apresentou duas fases.
-
-No segundo experimento, os mesmos líquidos foram adicionados lentamente, sem agitação, e o sistema permaneceu com quatro fases.
-
-As propriedades de líquidos e soluções que justificam os resultados obtidos nos experimentos"
-
-[node name="Iniciar" type="Button" parent="QuestoesUI" unique_id=1316908332]
-layout_mode = 0
-offset_left = 720.0
-offset_top = 348.0
-offset_right = 777.0
-offset_bottom = 379.0
-text = "Iniciar"
-
-[node name="Cancelar" type="Button" parent="QuestoesUI" unique_id=2139317817]
-layout_mode = 0
-offset_left = 852.0
-offset_top = 348.0
-offset_right = 928.0
-offset_bottom = 379.0
-text = "Cancelar"
-
-[node name="ExperimentoUI" type="Control" parent="." unique_id=466897031]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Experimento" type="TextureRect" parent="ExperimentoUI" unique_id=533825580]
-layout_mode = 0
-offset_left = 202.0
-offset_top = 207.0
-offset_right = 473.0
-offset_bottom = 408.0
-expand_mode = 1
-stretch_mode = 5
-
-[node name="BotaoAgitar" type="Button" parent="ExperimentoUI" unique_id=412105269]
-layout_mode = 0
-offset_left = 210.0
-offset_top = 446.0
-offset_right = 261.0
-offset_bottom = 471.0
-theme_override_font_sizes/font_size = 12
-text = "AGITAR"
-
-[node name="BotaoLentamente" type="Button" parent="ExperimentoUI" unique_id=322403337]
-layout_mode = 0
-offset_left = 300.0
-offset_top = 444.0
-offset_right = 456.0
-offset_bottom = 469.0
-theme_override_font_sizes/font_size = 12
-text = "ADICIONAR LENTAMENTE"
-
-[node name="StatusExperimentos" type="Label" parent="ExperimentoUI" unique_id=1606063570]
-layout_mode = 0
-offset_left = 4.0
-offset_top = 87.0
-offset_right = 253.0
-offset_bottom = 275.0
-
-[node name="AlternativasUI" type="Control" parent="ExperimentoUI" unique_id=790795199]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Fundo" type="ColorRect" parent="ExperimentoUI/AlternativasUI" unique_id=1783772994]
-layout_mode = 0
-offset_left = 673.0
-offset_top = 19.0
-offset_right = 986.0
-offset_bottom = 406.0
-
-[node name="Titulo" type="Label" parent="ExperimentoUI/AlternativasUI" unique_id=1910772328]
-layout_mode = 0
-offset_left = 691.0
-offset_top = 44.0
-offset_right = 968.0
-offset_bottom = 167.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "As propriedades de líquidos e 
-soluções que justificam 
-os resultados obtidos nos
-experimentos são ?"
-uppercase = true
-
-[node name="ListaAlternativas" type="VBoxContainer" parent="ExperimentoUI/AlternativasUI" unique_id=352988660]
-layout_mode = 0
-offset_left = 687.0
-offset_top = 208.0
-offset_right = 974.0
-offset_bottom = 394.0
-
-[node name="Resultado" type="Label" parent="ExperimentoUI/AlternativasUI" unique_id=749875603]
-layout_mode = 0
-offset_left = 328.0
-offset_top = 40.0
-offset_right = 619.0
-offset_bottom = 81.0
-theme_override_colors/font_color = Color(0.6862745, 0, 0.047058824, 1)
-text = "Resposta incorreta. Tente novamente"
-
-[node name="BotaoRecomecar" type="Button" parent="ExperimentoUI/AlternativasUI" unique_id=2055891285]
-layout_mode = 0
-offset_left = 360.0
-offset_top = 370.0
-offset_right = 541.0
-offset_bottom = 413.0
-text = "TENTAR NOVAMENTE !"
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=538163932]
-root_node = NodePath("../QuestoesUI")
-
-[node name="MaterialApoioUI" type="Control" parent="." unique_id=2067735058]
-anchors_preset = 0
-offset_left = -4.0
-offset_top = 2.0
-offset_right = 36.0
-offset_bottom = 42.0
-
-[node name="PainelApoio" type="Panel" parent="MaterialApoioUI" unique_id=1269903356]
-layout_mode = 0
-offset_left = 13.0
-offset_top = 182.0
-offset_right = 629.0
-offset_bottom = 410.0
-
-[node name="TitulodeApoio" type="Label" parent="MaterialApoioUI/PainelApoio" unique_id=1051315349]
-layout_mode = 0
-offset_left = 10.0
-offset_top = -126.0
-offset_right = 95.0
-offset_bottom = -79.0
-
-[node name="DescricaoApoio" type="Label" parent="MaterialApoioUI/PainelApoio" unique_id=33869076]
-layout_mode = 0
-offset_left = 248.0
-offset_top = 73.0
-offset_right = 372.0
-offset_bottom = 191.0
-
-[node name="BotaoSolubilidade" type="Button" parent="MaterialApoioUI/PainelApoio" unique_id=295180524]
-layout_mode = 0
-offset_left = 7.0
-offset_top = 60.0
-offset_right = 111.0
-offset_bottom = 91.0
-text = "Solubilidade"
-
-[node name="BotaoMiscibilidade" type="Button" parent="MaterialApoioUI/PainelApoio" unique_id=1024728437]
-layout_mode = 0
-offset_left = 7.0
-offset_top = 100.0
-offset_right = 117.0
-offset_bottom = 131.0
-text = "Miscibilidade"
-
-[node name="BotaoViscosidade" type="Button" parent="MaterialApoioUI/PainelApoio" unique_id=1084302466]
-layout_mode = 0
-offset_left = 7.0
-offset_top = 140.0
-offset_right = 106.0
-offset_bottom = 171.0
-text = "Viscosidade"
-
-[node name="BotaoDensidade" type="Button" parent="MaterialApoioUI/PainelApoio" unique_id=1883283586]
-layout_mode = 0
-offset_left = 7.0
-offset_top = 180.0
-offset_right = 97.0
-offset_bottom = 211.0
-text = "Densidade"
-
-[node name="ImagemPropriedade" type="TextureRect" parent="MaterialApoioUI/PainelApoio" unique_id=134991386]
-layout_mode = 0
-offset_left = -548.0
-offset_top = -99.0
-offset_right = -452.0
-offset_bottom = -28.0
-
-[node name="ExplicacaoPropriedade" type="Label" parent="MaterialApoioUI/PainelApoio" unique_id=1297951124]
-layout_mode = 0
-offset_left = 130.0
-offset_top = 63.0
-offset_right = 360.0
-offset_bottom = 194.0
-
-[node name="BotaoAvancarApoio" type="Button" parent="MaterialApoioUI/PainelApoio" unique_id=1386066611]
-layout_mode = 0
-offset_left = 276.0
-offset_top = 14.0
-offset_right = 379.0
-offset_bottom = 45.0
-text = "Botao "
-
-[node name="BotaoConsultar" type="Button" parent="." unique_id=1631891608]
-layout_mode = 0
-offset_left = 16.0
-offset_top = 205.0
-offset_right = 119.0
-offset_bottom = 236.0
-text = "CONSULTAR"
-
-[connection signal="mouse_entered" from="Papel" to="." method="_on_papel_mouse_entered"]
-[connection signal="mouse_exited" from="Papel" to="." method="_on_papel_mouse_exited"]
-[connection signal="pressed" from="Papel" to="." method="_on_papel_pressed"]
+[connection signal="mouse_entered" from="Botao_frasco" to="." method="_on_puzzlesquimica_mouse_entered"]
+[connection signal="mouse_exited" from="Botao_frasco" to="." method="_on_puzzlesquimica_mouse_exited"]

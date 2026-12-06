@@ -1,19 +1,24 @@
 [gd_scene format=3 uid="uid://sbfedypbkykq"]
 
 [ext_resource type="Texture2D" uid="uid://bqlai3i5flhaa" path="res://Assets/Sala-de-quimica.png" id="1_0brvi"]
+[ext_resource type="Script" uid="uid://dwoxqb14mfr5t" path="res://Script/puzzle_de_quimica.gd" id="1_4xeeh"]
+[ext_resource type="Texture2D" uid="uid://dqvprawfeblc7" path="res://Assets/Imagem Melhorada - Tubos de Ensaio.png novo modelo.png dev novo (1).png" id="2_by3q1"]
+[ext_resource type="Texture2D" uid="uid://7c081p0jp4ua" path="res://Assets/reação (1).png" id="4_61wju"]
 
 [node name="PuzzleDeQuimica" type="Control" unique_id=1710654038]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("1_4xeeh")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1860398815]
 layout_mode = 0
 offset_left = -10.0
-offset_top = -228.0
+offset_top = -229.0
 offset_right = 1027.0
-offset_bottom = 499.0
+offset_bottom = 498.0
 texture = ExtResource("1_0brvi")
 expand_mode = 1
+metadata/_edit_lock_ = true
 
 [node name="Frascos" type="Control" parent="." unique_id=987578309]
 anchors_preset = 0
@@ -21,22 +26,60 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Mel" type="Polygon2D" parent="Frascos" unique_id=156105958]
-position = Vector2(1, 0)
-color = Color(0.9019608, 0.6117647, 0.33333334, 0.78039217)
-polygon = PackedVector2Array(374, 322, 391, 322, 391, 390, 382, 394, 373, 391)
+position = Vector2(336.87222, 209.30081)
+scale = Vector2(0.18873481, 0.22735047)
+color = Color(1, 1, 1, 0.6784314)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(297.38965, 803.60156, 186.12244, 803.60156, 186.12244, 275.7821, 297.38977, 275.78204)
 
-[node name="Agua" type="Polygon2D" parent="Frascos" unique_id=877194798]
-color = Color(0, 1, 1, 0.5372549)
-polygon = PackedVector2Array(414, 322, 431, 322, 431, 390, 422, 393, 414, 390)
+[node name="ButtonMel" type="Button" parent="Frascos/Mel" unique_id=979959807]
+offset_left = 196.71924
+offset_top = 288.9776
+offset_right = 297.38953
+offset_bottom = 812.3986
+text = "
+"
+flat = true
 
-[node name="Oleo" type="Polygon2D" parent="Frascos" unique_id=19351672]
-color = Color(0.6745098, 0.6431373, 0.21960784, 0.7529412)
-polygon = PackedVector2Array(453, 322, 471, 322, 471, 390, 462, 393, 453, 390)
+[node name="Oleo" type="Polygon2D" parent="Frascos" unique_id=877194798]
+position = Vector2(391.78787, 210.4706)
+scale = Vector2(0.15940656, 0.22491352)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(384, 238, 503.1919, 237.99998, 502.18176, 815.99994, 385, 816)
+
+[node name="ButtonOleo" type="Button" parent="Frascos/Oleo" unique_id=661142222]
+offset_left = 390.27344
+offset_top = 295.8001
+offset_right = 503.19238
+offset_bottom = 802.66156
+flat = true
+
+[node name="Agua" type="Polygon2D" parent="Frascos" unique_id=19351672]
+position = Vector2(303.13513, 210.26413)
+scale = Vector2(0.1891892, 0.22641513)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(587, 255, 697, 255, 697, 838, 633.5713, 824.80927, 586, 838)
+
+[node name="ButtonAgua" type="Button" parent="Frascos/Agua" unique_id=948931302]
+offset_left = 591.2857
+offset_top = 285.9167
+offset_right = 691.7144
+offset_bottom = 805.91675
+flat = true
 
 [node name="Alcool" type="Polygon2D" parent="Frascos" unique_id=555786266]
-position = Vector2(33, -21)
-color = Color(0.9882353, 0.80784315, 0.50980395, 0.70980394)
-polygon = PackedVector2Array(461, 410, 469, 414, 479, 410, 479, 343, 461, 343)
+position = Vector2(346.58557, 213.70198)
+scale = Vector2(0.1871269, 0.21981895)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(777.08997, 820.2115, 894.6573, 820.2115, 894.65674, 278.85678, 778.7005, 279.07986)
+uv = PackedVector2Array(713.5691, 407.46463, 705.9739, 403.66714, 702.1765, 403.66714)
+
+[node name="ButtonAlcool" type="Button" parent="Frascos/Alcool" unique_id=2037721652]
+offset_left = 771.74585
+offset_top = 287.9553
+offset_right = 889.31323
+offset_bottom = 817.01794
+flat = true
 
 [node name="Mistura" type="Control" parent="." unique_id=1047498067]
 anchors_preset = 0
@@ -48,26 +91,58 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Mel" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1367596087]
+[node name="Mel" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1438286732]
+position = Vector2(497.77032, 233.59512)
+scale = Vector2(0.18541935, 0.19611974)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(190, 659.82587, 303.25684, 659.8259, 303.25684, 822.99146, 190, 822.9911)
 
-[node name="Agua" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1888542152]
+[node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1888542152]
+position = Vector2(461.00003, 217)
+scale = Vector2(0.1874997, 0.21396194)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(500.00024, 550.98956, 500, 354.6931, 388, 354.6931, 388, 550.98956)
 
-[node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1987248656]
+[node name="Agua" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1987248656]
+position = Vector2(417.82794, 185.3359)
+scale = Vector2(0.1968753, 0.23837863)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(691.6665, 623.647, 585, 623.6469, 585, 745.30206, 691.6665, 745.3021)
 
 [node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=616400677]
+position = Vector2(387.75027, 190.36835)
+scale = Vector2(0.18749975, 0.27368444)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(780, 280, 891, 280, 892, 375, 781, 375)
 
 [node name="FrascoAdicionar" type="Control" parent="Mistura" unique_id=1165406885]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Mel" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1016917081]
+[node name="Mel" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=509421067]
+position = Vector2(538.7703, 233.59512)
+scale = Vector2(0.18541935, 0.19611974)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(190, 659.82587, 303.25684, 659.8259, 303.25684, 822.99146, 190, 822.9911)
 
-[node name="Agua" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1668974880]
+[node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1906361246]
+position = Vector2(500, 217.00002)
+scale = Vector2(0.1874997, 0.21396194)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(500.00024, 550.98956, 500, 354.6931, 388, 354.6931, 388, 550.98956)
 
-[node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=518085725]
+[node name="Agua" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1164906791]
+position = Vector2(457.82794, 185.3359)
+scale = Vector2(0.1968753, 0.23837863)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(691.6665, 623.647, 585, 623.6469, 585, 745.30206, 691.6665, 745.3021)
 
-[node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1023628598]
+[node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1080955174]
+position = Vector2(426.75024, 190.36836)
+scale = Vector2(0.18749975, 0.27368444)
+texture = ExtResource("2_by3q1")
+polygon = PackedVector2Array(780, 280, 891, 280, 892, 375, 781, 375)
 
 [node name="Reação" type="Control" parent="." unique_id=540292591]
 anchors_preset = 0
@@ -80,6 +155,18 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Solubilidade" type="Polygon2D" parent="Reação/Agitar" unique_id=627591281]
+position = Vector2(378.56293, 179.54808)
+scale = Vector2(0.14583296, 0.246824)
+texture = ExtResource("4_61wju")
+polygon = PackedVector2Array(1203, 330, 1203.0002, 868.8454, 1065.8569, 868.8454, 1059, 330)
+
+[node name="ButtonAgitar" type="Button" parent="Reação/Agitar" unique_id=117865513]
+layout_mode = 0
+offset_left = 653.0
+offset_top = 293.0
+offset_right = 718.0
+offset_bottom = 324.0
+text = "AGITAR"
 
 [node name="Adicionar" type="Control" parent="Reação" unique_id=346114029]
 anchors_preset = 0
@@ -87,3 +174,79 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Densidade" type="Polygon2D" parent="Reação/Adicionar" unique_id=345807715]
+position = Vector2(369.2081, 178.13904)
+scale = Vector2(0.16107379, 0.2495544)
+texture = ExtResource("4_61wju")
+polygon = PackedVector2Array(1259, 312, 1408, 314, 1408, 873, 1260, 871)
+
+[node name="ButtonAdicionar" type="Button" parent="Reação/Adicionar" unique_id=1352747870]
+layout_mode = 0
+offset_left = 653.0
+offset_top = 335.0
+offset_right = 735.0
+offset_bottom = 366.0
+text = "Adicionar"
+
+[node name="Questao" type="Control" parent="." unique_id=2145741470]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Enunciado" type="RichTextLabel" parent="Questao" unique_id=1351227214]
+layout_mode = 0
+offset_right = 386.0
+offset_bottom = 342.0
+text = "ENUCIADO"
+
+[node name="Alternativas" type="Control" parent="Questao" unique_id=1984536788]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AlternativaA" type="Button" parent="Questao/Alternativas" unique_id=1219384108]
+layout_mode = 0
+offset_left = 414.0
+offset_top = -2.0
+offset_right = 433.0
+offset_bottom = 29.0
+text = "A"
+
+[node name="AlternativaB" type="Button" parent="Questao/Alternativas" unique_id=381087089]
+layout_mode = 0
+offset_left = 403.0
+offset_top = 41.0
+offset_right = 422.0
+offset_bottom = 72.0
+text = "B"
+
+[node name="AlternativaC" type="Button" parent="Questao/Alternativas" unique_id=1017490805]
+layout_mode = 0
+offset_left = 407.0
+offset_top = 129.0
+offset_right = 426.0
+offset_bottom = 160.0
+text = "C"
+
+[node name="AlternativaD" type="Button" parent="Questao/Alternativas" unique_id=1659507008]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 221.0
+offset_right = 294.0
+offset_bottom = 252.0
+text = "D"
+
+[node name="AlternativaE" type="Button" parent="Questao/Alternativas" unique_id=1903958091]
+layout_mode = 0
+offset_left = 800.0
+offset_top = 221.0
+offset_right = 817.0
+offset_bottom = 252.0
+text = "E"
+
+[node name="Feedback" type="Label" parent="Questao" unique_id=619396820]
+layout_mode = 0
+offset_left = 737.0
+offset_top = 142.0
+offset_right = 818.0
+offset_bottom = 165.0
+text = "Feedback"
