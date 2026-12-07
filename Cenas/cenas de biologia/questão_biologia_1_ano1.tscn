@@ -172,9 +172,9 @@ text = "D"
 
 [node name="FeedbackRevisao" type="Label" parent="RevisaoPanel" unique_id=58073879]
 layout_mode = 0
-offset_left = 424.0
+offset_left = 280.0
 offset_top = -80.0
-offset_right = 573.0
+offset_right = 429.0
 offset_bottom = -57.0
 text = "alternativa correta "
 

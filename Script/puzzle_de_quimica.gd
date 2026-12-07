@@ -231,7 +231,7 @@ func _verificar_resposta(resposta: String) -> void:
 		)
 
 		if not registrada:
-			feedback.text = "Resposta correta, mas não foi possível registrar a conclusão da atividade."
+			feedback.text = "Resposta correta, mas não foi possível\nregistrar a conclusão da atividade."
 			feedback.show()
 
 			print("ERRO: atividade não registrada no BancoMaterias.")
@@ -239,7 +239,7 @@ func _verificar_resposta(resposta: String) -> void:
 
 		questao_concluida = true
 
-		feedback.text = "Correto! Você identificou as propriedades envolvidas nos experimentos."
+		feedback.text = "Correto! Você identificou as propriedades\nenvolvidas nos experimentos."
 		feedback.show()
 
 		alternativa_a.disabled = true
@@ -251,7 +251,7 @@ func _verificar_resposta(resposta: String) -> void:
 		print("Atividade experimento_misturas concluída!")
 
 	else:
-		feedback.text = "Resposta incorreta. Analise novamente os fenômenos observados."
+		feedback.text = "Resposta incorreta.\nAnalise novamente os fenômenos observados."
 		feedback.show()
 		
 		
@@ -259,7 +259,7 @@ func _configurar_questao() -> void:
 
 	enunciado.text = """Para verificar o comportamento de diferentes líquidos, foram realizados dois experimentos utilizando mel, água, óleo e álcool etílico, em volumes iguais.
 
-No primeiro experimento, os líquidos foram misturados e agitados. Após um período de repouso, observou-se a formação de duas fases.
+No primeiro experimento, os líquidos foram misturados e agitados.\nApós um período de repouso, observou-se a formação de duas fases.
 
 No segundo experimento, os líquidos foram adicionados lentamente, sem agitação,\n observando-se a formação de quatro fases.
 
