@@ -93,7 +93,8 @@ flat = true
 
 [node name="Mistura" type="Control" parent="." unique_id=1047498067]
 anchors_preset = 0
-offset_right = 40.0
+offset_left = 75.0
+offset_right = 109.0
 offset_bottom = 40.0
 
 [node name="FrascoAgitar" type="Control" parent="Mistura" unique_id=296766382]
@@ -102,25 +103,25 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Mel" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1438286732]
-position = Vector2(497.77032, 233.59512)
+position = Vector2(422.77032, 233.59512)
 scale = Vector2(0.18541935, 0.19611974)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(190, 659.82587, 303.25684, 659.8259, 303.25684, 822.99146, 190, 822.9911)
 
 [node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1888542152]
-position = Vector2(461.00003, 217)
+position = Vector2(386, 217)
 scale = Vector2(0.1874997, 0.21396194)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(500.00024, 550.98956, 500, 354.6931, 388, 354.6931, 388, 550.98956)
 
 [node name="Agua" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=1987248656]
-position = Vector2(417.82794, 185.3359)
+position = Vector2(342.82794, 185.3359)
 scale = Vector2(0.1968753, 0.23837863)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(691.6665, 623.647, 585, 623.6469, 585, 745.30206, 691.6665, 745.3021)
 
 [node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAgitar" unique_id=616400677]
-position = Vector2(387.75027, 190.36835)
+position = Vector2(312.75024, 190.36835)
 scale = Vector2(0.18749975, 0.27368444)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(780, 280, 891, 280, 892, 375, 781, 375)
@@ -131,25 +132,25 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Mel" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=509421067]
-position = Vector2(538.7703, 233.59512)
+position = Vector2(463.77032, 233.59512)
 scale = Vector2(0.18541935, 0.19611974)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(190, 659.82587, 303.25684, 659.8259, 303.25684, 822.99146, 190, 822.9911)
 
 [node name="Oleo" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1906361246]
-position = Vector2(500, 217.00002)
+position = Vector2(425, 217)
 scale = Vector2(0.1874997, 0.21396194)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(500.00024, 550.98956, 500, 354.6931, 388, 354.6931, 388, 550.98956)
 
 [node name="Agua" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1164906791]
-position = Vector2(457.82794, 185.3359)
+position = Vector2(382.82794, 185.3359)
 scale = Vector2(0.1968753, 0.23837863)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(691.6665, 623.647, 585, 623.6469, 585, 745.30206, 691.6665, 745.3021)
 
 [node name="Alcool" type="Polygon2D" parent="Mistura/FrascoAdicionar" unique_id=1080955174]
-position = Vector2(426.75024, 190.36836)
+position = Vector2(351.75024, 190.36835)
 scale = Vector2(0.18749975, 0.27368444)
 texture = ExtResource("2_by3q1")
 polygon = PackedVector2Array(780, 280, 891, 280, 892, 375, 781, 375)
@@ -158,11 +159,13 @@ polygon = PackedVector2Array(780, 280, 891, 280, 892, 375, 781, 375)
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+mouse_filter = 2
 
 [node name="Agitar" type="Control" parent="Reação" unique_id=2110455192]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+mouse_filter = 2
 
 [node name="Solubilidade" type="Polygon2D" parent="Reação/Agitar" unique_id=627591281]
 position = Vector2(378.56293, 179.54808)
@@ -182,6 +185,7 @@ text = "AGITAR"
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+mouse_filter = 2
 
 [node name="Densidade" type="Polygon2D" parent="Reação/Adicionar" unique_id=345807715]
 position = Vector2(369.2081, 178.13904)
@@ -201,6 +205,7 @@ text = "Adicionar"
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+mouse_filter = 2
 
 [node name="Enunciado" type="RichTextLabel" parent="Questao" unique_id=1351227214]
 layout_mode = 0
@@ -212,9 +217,9 @@ text = "ENUCIADO"
 
 [node name="Alternativas" type="Control" parent="Questao" unique_id=1984536788]
 anchors_preset = 0
-offset_left = 20.0
-offset_right = 60.0
-offset_bottom = 40.0
+offset_left = 74.0
+offset_right = 98.0
+offset_bottom = 36.0
 
 [node name="AlternativaA" type="Button" parent="Questao/Alternativas" unique_id=1219384108]
 layout_mode = 0

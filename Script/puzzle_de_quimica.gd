@@ -222,9 +222,24 @@ func _verificar_resposta(resposta: String) -> void:
 		return
 
 	if resposta == "A":
+
+		# Registra a conclusão no BancoMaterias.
+		var registrada = BancoMaterias.concluir_atividade(
+			"quimica",
+			DadosOperador.conteudo,
+			"experimento_misturas"
+		)
+
+		if not registrada:
+			feedback.text = "Resposta correta, mas não foi possível registrar a conclusão da atividade."
+			feedback.show()
+
+			print("ERRO: atividade não registrada no BancoMaterias.")
+			return
+
 		questao_concluida = true
 
-		feedback.text = "Correto! Você identificou as propriedades\n envolvidas nos experimentos."
+		feedback.text = "Correto! Você identificou as propriedades envolvidas nos experimentos."
 		feedback.show()
 
 		alternativa_a.disabled = true
@@ -233,9 +248,13 @@ func _verificar_resposta(resposta: String) -> void:
 		alternativa_d.disabled = true
 		alternativa_e.disabled = true
 
+		print("Atividade experimento_misturas concluída!")
+
 	else:
-		feedback.text = "Resposta incorreta.\nAnalise novamente os fenômenos observados."
+		feedback.text = "Resposta incorreta. Analise novamente os fenômenos observados."
 		feedback.show()
+		
+		
 func _configurar_questao() -> void:
 
 	enunciado.text = """Para verificar o comportamento de diferentes líquidos, foram realizados dois experimentos utilizando mel, água, óleo e álcool etílico, em volumes iguais.
